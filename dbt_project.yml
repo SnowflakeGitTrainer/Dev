@@ -1,10 +1,10 @@
 models:
   my_new_project:
     staging:
-      +materialized: view
+      +materialized: table
 
     intermediate:
-      +materialized: view
+      +materialized: table
 
     marts:
       +materialized: table
