@@ -2,9 +2,3 @@ models:
   my_new_project:
     staging:
       +materialized: table
-
-    intermediate:
-      +materialized: table
-
-    marts:
-      +materialized: table
