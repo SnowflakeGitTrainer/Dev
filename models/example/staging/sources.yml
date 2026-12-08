@@ -6,3 +6,4 @@ sources:
     schema: STG_PHARMA_SALES
     tables:
       - name: PHARMA_CSV_STAGE
+      - name: PHARMA_JSON_STAGE
