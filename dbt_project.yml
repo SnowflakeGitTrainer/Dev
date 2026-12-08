@@ -1,4 +1,13 @@
+name: 'pharma_project'
+version: '1.0.0'
+config-version: 2
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+snapshot-paths: ["snapshots"]
+
 models:
-  my_new_project:
-    staging:
-      +materialized: table
+  pharma_project:
+    +materialized: table
