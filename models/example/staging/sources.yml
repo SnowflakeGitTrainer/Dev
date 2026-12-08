@@ -5,4 +5,4 @@ sources:
     database: PHARMA_MARKET_DEV
     schema: STG_PHARMA_SALES
     tables:
-      - name: PHARMA_CSV_STAGE
+      - name: STG_PHARMA_DBT
